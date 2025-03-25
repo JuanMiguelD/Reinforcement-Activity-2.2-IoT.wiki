@@ -1,6 +1,6 @@
 En esta actividad, se diseñará y validará el componente de conectividad de un sistema IoT aplicado a la automatización del registro de producción en una fábrica textil. La conectividad es un aspecto clave, ya que el sistema debe permitir la captura y transmisión de datos de múltiples dispositivos de manera confiable y eficiente, incluso en condiciones de conectividad intermitente.
 
-El objetivo es definir la arquitectura de red más adecuada, seleccionar los protocolos de comunicación óptimos e implementar una simulación en Cisco Packet Tracer para evaluar el rendimiento del sistema. Se dará especial atención al uso de MQTT para la gestión de datos y a la capacidad de manejar múltiples registros simultáneos sin pérdida de información.
+El objetivo es definir el tipo de red más adecuado, seleccionar los protocolos de comunicación óptimos e implementar una simulación en Cisco Packet Tracer para evaluar el rendimiento del sistema. Se dará especial atención al uso de MQTT para la gestión de datos y a la capacidad de manejar múltiples registros simultáneos sin pérdida de información.
 
 Este ejercicio permitirá comprender los retos asociados a la conectividad en entornos IoT y optimizar el diseño del sistema antes de su implementación real
 
